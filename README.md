@@ -16,29 +16,47 @@
 ---
 ---
 
-## 🔧 Як завантажити?
+## 🔧 Як запустити?
 
-1. Завантажте Flutter SDK з офіційного сайту:  
+### 1. Завантаження Flutter SDK з офіційного сайту:  
    👉 [Flutter Install](https://docs.flutter.dev/get-started/install)
 
-2. Розпакуйте архів у зручне місце (наприклад, `C:\src\flutter` на Windows або `~/development/flutter` на Linux/MacOS).
+### 2. Розпакування архіву
+Наприклад, `C:\src\flutter` на Windows або `~/development/flutter` на Linux/MacOS.
 
-3. Додайте Flutter у змінну оточення `PATH`.  
+### 3. Додавання Flutter у змінну оточення `PATH`.  
    - **Windows**: через *System Properties → Environment Variables*.  
    - **Linux/MacOS**: додайте у файл `~/.bashrc` або `~/.zshrc`:  
      ```bash
      export PATH="$PATH:`pwd`/flutter/bin"
      ```
 
-4. Перевірте встановлення:
+### 4. Перевірка встановлення:
 ```bash
 flutter doctor
 ```
-6. **Клонування репозиторію**
 
+### 5. Клонування репозиторію
 Склонуйте проєкт у вашу робочу директорію:
 ```bash
-git clone <посилання-на-репозиторій>
+git clone https://github.com/kobetskiy/prog_genius_test_work.git
 cd <назва-проєкту>
 ```
 
+### 6. Встановлення залежностей
+Встановіть всі пакети, необхідні для проєкту:
+```bash
+flutter pub get
+```
+
+### 7. Запуск у середовищі розробки
+   1.	Відкрийте папку проєкту у IDE.
+   2.	Дочекайтесь завантаження залежностей.
+   3.	Виберіть пристрій (емулятор або телефон) і натисніть Run ▶.
+
+### 8. Збірка релізної версії
+Для збірки релізної версії:
+```bash
+flutter build apk --release   # для Android
+flutter build ios --release   # для iOS (macOS з Xcode)
+```
